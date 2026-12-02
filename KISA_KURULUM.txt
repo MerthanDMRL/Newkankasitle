@@ -1,0 +1,15 @@
+NEWKANKASITLE EA AUTOMATIC SYNC (Netlify)
+
+1) Extract ZIP and upload ALL files to a GitHub repository.
+2) On EXISTING Netlify project: Project configuration > Developer settings
+   > Continuous deployment > Repository > Link repository.
+3) Connect GitHub repo. Keep the existing Netlify project/domain.
+4) Build command: npm run build; publish: dist; functions: netlify/functions.
+5) Test / .netlify/functions/club-data (remove the space after slash).
+6) In Functions: sync-club > Run now (optional).
+
+If the endpoint responds 503, EA may block Netlify. It is an unofficial
+API; no guaranteed live response. Existing content remains visible.
+
+This is NOT a drag-only gallery update; Netlify Functions require a build.
+See README_TR.md for details and troubleshooting.
